@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi everyone, I'm VectorTorres 🌙
 
-<!--
-**VectorTorres/VectorTorres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, world. Web developer.
 
-Here are some ideas to get you started:
+### Who am I
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about CLI design
+- 📍 Based in Los Angeles, USA
+- 🗣️ Speaks Czech & Portuguese
+
+### Currently
+
+- 🔨 Building my dotfiles
+- 🧪 Exploring web performance
+
+### When I'm not coding
+
+- Enjoys kayaking and dogs
+- Will happily debate editor themes
+
+_Happy coding!_
